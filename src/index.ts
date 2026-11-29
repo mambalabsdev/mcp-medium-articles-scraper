@@ -214,7 +214,7 @@ server.registerTool(
       "Read Medium stories by tag, author, publication, or story link. Returns one row per story with title, subtitle, link, author, publication, publish date, reading time, claps, responses, member-only flag, and tags, optionally the story text, plus a free summary row per source with its name and follower count.",
     annotations: {
       title: "Get Medium articles",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
