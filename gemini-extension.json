@@ -1,0 +1,25 @@
+{
+  "name": "mcp-medium-articles-scraper",
+  "version": "1.0.4",
+  "description": "MCP server for Medium Articles Scraper: Medium stories by tag, author, or publication with claps and responses.",
+  "mcpServers": {
+    "mcp-medium-articles-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-medium-articles-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
