@@ -1,0 +1,49 @@
+{
+  "name": "mamba-medium-articles-scraper",
+  "displayName": "Medium Articles Scraper",
+  "version": "1.0.4",
+  "description": "MCP server for Medium Articles Scraper: Medium stories by tag, author, or publication with claps and responses.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/medium-articles-scraper",
+  "repository": "https://github.com/mambalabsdev/mcp-medium-articles-scraper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "medium",
+    "medium-articles",
+    "blog",
+    "articles",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/medium-articles-scraper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-medium-articles-scraper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-medium-articles-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-medium-articles-scraper@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
