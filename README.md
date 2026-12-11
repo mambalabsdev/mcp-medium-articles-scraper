@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Medium Articles Scraper actor on Apify. Medium 
 
 ## What it does
 
-Takes Medium tags, authors, publications, or story links and returns one row per story with title, link, author, publication, publish date, reading time, claps, responses, member-only flag, and tags, optionally the story text, plus a free summary row per source.
+Takes Medium tags, authors, publications, or story links and returns one row per story with title, link, author, publication, publish date, reading time, claps, claps per day, responses, member-only flag, and tags, optionally the story text, plus a free summary row per source.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
