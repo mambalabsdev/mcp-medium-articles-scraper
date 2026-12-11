@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Medium Articles Scraper actor on Apify. Medium stories as rows.
 
+![Medium Articles Scraper output sample](docs/screenshots/medium-articles-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
