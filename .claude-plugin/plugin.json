@@ -1,7 +1,7 @@
 {
   "name": "mamba-medium-articles-scraper",
   "displayName": "Medium Articles Scraper",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Medium Articles Scraper: Medium stories by tag, author, or publication with claps and responses.",
   "author": {
     "name": "Mamba Labs",
@@ -39,7 +39,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-medium-articles-scraper@1.0.4"
+        "@mambalabsdev/mcp-medium-articles-scraper@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
